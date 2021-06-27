@@ -1,2 +1,0 @@
-# What is MADAssistant?
-MADAssistant (**M**obile **A**ndroid **D**ebugging Assistant) is a library that enabled on-device app debugging by providing a means to log a variety of information to a companion device
